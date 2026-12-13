@@ -1,0 +1,36 @@
+/* ESTILO GENERAL */
+body {
+    background-color: #f0f8f0;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    color: #ffffff;
+    background-color: #14532d;
+    text-align: center;
+    padding: 20px;
+}
+
+/* SUBTITULOS */
+h2 {
+    color: #166534;
+    text-align: center;
+}
+
+/* TITULOS SECUNDARIOS */
+h3 {
+    color: #d97706;
+}
+
+/* PARRAFOS */
+p {
+    color: #333333;
+    font-size: 16px;
+}
+
+/* LINEAS HORIZONTALES */
+hr {
+    border: 2px solid #16a34a;
+}

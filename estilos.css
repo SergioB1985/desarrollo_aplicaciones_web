@@ -1,36 +1,132 @@
 /* ESTILO GENERAL */
 body {
-    background-color: #f0f8f0;
     font-family: Arial, sans-serif;
-    margin: 20px;
+    background-color: #f0f8f0;
+    color: #333333;
+    margin: 0;
 }
 
-/* TITULO PRINCIPAL */
-h1 {
-    color: #ffffff;
+/* ENCABEZADO */
+header {
     background-color: #14532d;
+    color: white;
     text-align: center;
+    padding: 25px;
+}
+
+h1 {
+    color: white;
+    font-size: 35px;
+}
+
+header h2 {
+    color: #d9f99d;
+}
+
+header h3 {
+    color: #ffffff;
+}
+
+/* MENU */
+nav {
+    background-color: #16a34a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* CONTENIDO */
+main {
     padding: 20px;
 }
 
-/* SUBTITULOS */
-h2 {
-    color: #166534;
-    text-align: center;
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
 }
 
-/* TITULOS SECUNDARIOS */
+h2 {
+    color: #166534;
+}
+
 h3 {
     color: #d97706;
 }
 
-/* PARRAFOS */
 p {
-    color: #333333;
     font-size: 16px;
+    line-height: 1.6;
 }
 
-/* LINEAS HORIZONTALES */
-hr {
-    border: 2px solid #16a34a;
+/* IMAGEN */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* LISTAS */
+li {
+    margin: 10px;
+}
+
+/* INFORMACION COMPLEMENTARIA */
+aside {
+    background-color: #dcfce7;
+    padding: 20px;
+    margin: 20px;
+    border-left: 5px solid #16a34a;
+}
+
+/* VIDEO DE YOUTUBE */
+.contenedor-video {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: 20px auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.contenedor-video iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border: none;
+}
+
+/* ENLACES */
+a {
+    color: #166534;
+}
+
+/* PIE DE PAGINA */
+footer {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* ADAPTACION PARA CELULARES */
+@media (max-width: 600px) {
+    .contenedor-video iframe {
+        height: 230px;
+    }
 }
